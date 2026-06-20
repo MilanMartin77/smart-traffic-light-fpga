@@ -34,9 +34,7 @@ Traditional traffic lights run on fixed timers regardless of actual traffic volu
 
 *Keypad (left) for vehicle count entry, Boolean Board (center) running the FSM and driving the 7-segment timer/count displays, SSD1331 OLED module (right) showing the active traffic light state.*
 
-**Video:**
-![Demo](docs/videos/demo.mp4)
-
+**Video:** [Watch the demo](docs/videos/demo.mp4)
 
 ---
 
