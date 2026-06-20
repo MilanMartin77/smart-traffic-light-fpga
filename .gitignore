@@ -1,0 +1,38 @@
+# Vivado generated project files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+vivado*.jou
+vivado*.log
+webtalk*.log
+webtalk*.jou
+*.bit
+*.hwh
+*.xsa
+*.dcp
+*.bin
+
+# Simulation outputs
+*.vcd
+*.out
+sim/*.out
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+.vscode/
